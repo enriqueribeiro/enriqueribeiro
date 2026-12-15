@@ -1,63 +1,23 @@
-# Oi, eu sou o Enrique 👋
+<!-- Gerado por scripts/render.mjs. Edite scripts/config.json, não este arquivo. -->
+<div align="center">
 
-FullStack dev em Goiânia, curtindo transformar processo manual chato em produto que funciona sozinho.
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/header-light.svg"><img src="assets/cards/header-dark.svg" width="100%" alt="ENRIQUE: FullStack dev que transforma processo manual em produto, Goiânia, Brasil"></picture>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/enriqueeribeiro)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/enriqueribeiro)
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/about-light.svg"><img src="assets/cards/about-dark.svg" width="100%" alt="Sobre mim, em formato git log"></picture>
 
----
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-light.svg"><img src="assets/cards/stack-dark.svg" width="100%" alt="Stack: Python, FastAPI, Flask, Java, Next.js, TypeScript, JavaScript, Tailwind, Docker, PostgreSQL, Redis, Git, Playwright, Cypress"></picture>
 
-## O que eu curto fazer
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg"><img src="assets/cards/stats-dark.svg" width="49%" alt="Stats do GitHub no último ano"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/languages-light.svg"><img src="assets/cards/languages-dark.svg" width="49%" alt="Linguagens mais usadas"></picture>
 
-Passo boa parte do tempo entre APIs em Python/Java, frontends em Next.js e containers Docker. Gosto de pegar um processo manual — planilha, formulário, aprovação por e-mail — e transformar em algo automatizado, com código limpo e sem gambiarra escondida.
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/streak-light.svg"><img src="assets/cards/streak-dark.svg" width="100%" alt="Contribuições no último ano e sequências"></picture>
 
-Um dos projetos que mais me orgulho foi eliminar um processo 100% manual de geração de documentos na Pacto Soluções (Google Sheets API + Flask + Docker), que rendeu um prêmio interno de inovação.
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/projects-light.svg"><img src="assets/cards/projects-dark.svg" width="100%" alt="Projetos"></picture>
 
----
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/project-1-light.svg"><img src="assets/cards/project-1-dark.svg" width="49%" alt="Projeto 1: em breve"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/project-2-light.svg"><img src="assets/cards/project-2-dark.svg" width="49%" alt="Projeto 2: em breve"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/project-3-light.svg"><img src="assets/cards/project-3-dark.svg" width="49%" alt="Projeto 3: em breve"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/project-4-light.svg"><img src="assets/cards/project-4-dark.svg" width="49%" alt="Projeto 4: em breve"></picture>
 
-## 🛠️ Stack que uso no dia a dia
+<a href="https://instagram.com/rrickr"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/link-1-light.svg"><img src="assets/cards/link-1-dark.svg" width="23%" alt="Instagram @rrickr"></picture></a> <a href="https://github.com/enriqueribeiro"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/link-2-light.svg"><img src="assets/cards/link-2-dark.svg" width="23%" alt="GitHub @enriqueribeiro"></picture></a> <a href="https://www.linkedin.com/in/enriqueeribeiro"><picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/link-3-light.svg"><img src="assets/cards/link-3-dark.svg" width="23%" alt="LinkedIn in/enriqueeribeiro"></picture></a> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/link-4-light.svg"><img src="assets/cards/link-4-dark.svg" width="23%" alt="E-mail a definir"></picture>
 
-**Backend**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/footer-light.svg"><img src="assets/cards/footer-dark.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
 
-**Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-
-**Infra**
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**Testes**
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-
----
-
-## 📦 No que ando trabalhando
-
-**🔷 AtivuZx** — plataforma de gestão de ativos, full-stack do zero.
-`FastAPI · PostgreSQL · Next.js 14 · TypeScript · Docker`
-
-**🟣 FilezPlatform** — SaaS multi-tenant de geração e automação de documentos, com workers assíncronos e webhooks.
-`FastAPI · Celery · Redis · Next.js 14 · S3/MinIO`
-
-**🟢 TermoApp** — gerador automatizado de termos de entrega. Tirou um processo 100% manual da planilha e colocou em produção — premiado internamente.
-`Flask · PostgreSQL · Google Sheets API · ClickSign`
-
-**🔴 Tela de Apoio (ZW)** — sistema Java corporativo em produção contínua desde 2021, onde mexo bastante no dia a dia.
-`Java · JSF · Maven · GitLab CI/CD`
-
-**🔵 Formulário de Cancelamento** — wizard de 5 etapas para qualificar churn e retenção, com fila resiliente e rate limiting distribuído.
-`Next.js 14 · TypeScript · PostgreSQL · Upstash Redis`
-
----
-
-Falo português e inglês fluentemente, e estou aberto a oportunidades internacionais 🌍
+</div>

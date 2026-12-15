@@ -1,0 +1,55 @@
+name: Profile cards
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # todo dia, 03:17 em Goiânia
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/**"
+      - "assets/avatar.jpg"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/profile-cards.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-cards-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Buscar números do GitHub
+        run: node scripts/fetch.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Opcional: PAT para contar contribuições e linguagens de repos privados.
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+
+      - name: Desenhar cards e README
+        run: node scripts/render.mjs
+
+      - name: Commit se algo mudou
+        run: |
+          git add README.md assets/
+          if git diff --cached --quiet; then
+            echo "Nada mudou."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza cards do perfil"
+          git push

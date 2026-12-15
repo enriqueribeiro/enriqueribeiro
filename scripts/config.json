@@ -1,0 +1,50 @@
+{
+  "username": "enriqueribeiro",
+  "headerName": "ENRIQUE",
+  "role": "FullStack dev que transforma processo manual em produto",
+  "location": "Goiânia, Brasil",
+  "avatar": {
+    "file": "assets/avatar.jpg",
+    "crop": { "left": 0.21, "top": 0.1, "size": 0.58 },
+    "mask": { "cx": 0.5, "cy": 0.47, "rx": 0.46, "ry": 0.56 }
+  },
+  "about": [
+    { "message": "construindo AtivuZx: gestão de ativos full-stack do zero", "date": "agora" },
+    { "message": "FilezPlatform: SaaS multi-tenant de documentos, workers e webhooks", "date": "agora" },
+    { "message": "Formulário de Cancelamento: wizard de churn com fila resiliente", "date": "agora" },
+    { "message": "TermoApp: tirou um processo 100% manual da planilha, premiado na Pacto", "date": "prêmio" },
+    { "message": "Tela de Apoio (ZW): Java corporativo em produção contínua", "date": "2021" },
+    { "message": "init: FullStack dev em Goiânia, Python/Java + Next.js + Docker", "date": "init" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Flask", "icon": "flask" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Tailwind", "icon": "tailwindcss" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Playwright", "icon": "line:play" },
+    { "name": "Cypress", "icon": "cypress" }
+  ],
+  "projects": [
+    { "placeholder": true },
+    { "placeholder": true },
+    { "placeholder": true },
+    { "placeholder": true }
+  ],
+  "links": [
+    { "label": "Instagram", "handle": "@rrickr", "url": "https://instagram.com/rrickr", "icon": "instagram" },
+    { "label": "GitHub", "handle": "@enriqueribeiro", "url": "https://github.com/enriqueribeiro", "icon": "github" },
+    { "label": "LinkedIn", "handle": "in/enriqueeribeiro", "url": "https://www.linkedin.com/in/enriqueeribeiro", "icon": "line:linkedin" },
+    { "label": "E-mail", "handle": "a definir", "url": "", "icon": "line:mail", "placeholder": true }
+  ],
+  "languages": {
+    "exclude": ["enriqueribeiro"]
+  }
+}
