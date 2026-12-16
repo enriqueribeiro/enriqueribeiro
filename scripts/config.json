@@ -65,6 +65,10 @@
       "icon": "openjdk"
     },
     {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
       "name": "Next.js",
       "icon": "nextdotjs"
     },

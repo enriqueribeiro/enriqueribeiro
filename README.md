@@ -5,7 +5,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/about-light.svg"><img src="assets/cards/about-dark.svg" width="100%" alt="Sobre mim, em formato git log"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-light.svg"><img src="assets/cards/stack-dark.svg" width="100%" alt="Stack: Python, FastAPI, Flask, Java, Next.js, TypeScript, JavaScript, Tailwind, Docker, PostgreSQL, Redis, Git, Playwright, Cypress"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-light.svg"><img src="assets/cards/stack-dark.svg" width="100%" alt="Stack: Python, FastAPI, Flask, Java, Rust, Next.js, TypeScript, JavaScript, Tailwind, Docker, PostgreSQL, Redis, Git, Playwright, Cypress"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg"><img src="assets/cards/stats-dark.svg" width="49%" alt="Stats do GitHub no último ano"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/languages-light.svg"><img src="assets/cards/languages-dark.svg" width="49%" alt="Linguagens mais usadas"></picture>
 
