@@ -170,11 +170,13 @@ export function stats({ theme, data }) {
     ['commits', data.commits],
     ['PRs', data.prs],
     ['issues', data.issues],
+    // Contribuições em repos privados (o GITHUB_TOKEN só enxerga o total).
+    ...(data.privateContributions > 0 ? [['privadas', data.privateContributions]] : []),
     ['stars', data.stars],
     ['repos', data.repos],
   ];
   const max = Math.max(10, ...items.map((i) => i[1]));
-  const maxBlocks = 11, bw = 62, bh = 14, bg = 4, baseY = 332;
+  const maxBlocks = 11, bw = items.length > 5 ? 56 : 62, bh = 14, bg = 4, baseY = 332;
   const colW = (HALF - 60) / items.length;
   const parts = [];
   items.forEach(([name, n], i) => {
@@ -196,9 +198,9 @@ export function stats({ theme, data }) {
       `<text x="${r2(cx)}" y="${baseY + 26}" font-size="13" text-anchor="middle" fill="${theme.sub}">${name}</text>`,
     );
   });
-  if (!data.sample && data.tokenKind === 'GITHUB_TOKEN' && data.privateContributions > 0)
+  if (data.privateContributions > 0)
     parts.push(
-      `<text x="28" y="64" font-size="12" fill="${theme.sub}">só públicos · +${fmtNum(data.privateContributions)} contribuições privadas</text>`,
+      `<text x="28" y="64" font-size="12" fill="${theme.sub}">commits, PRs e issues só de repos públicos; privadas = repos privados</text>`,
     );
   return card({
     w: HALF, h: 380, theme, T: 12, title: 'stats', command: 'último ano', body: parts.join('\n'), sample: data.sample,

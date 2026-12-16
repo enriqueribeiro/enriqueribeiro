@@ -38,7 +38,7 @@ export function sampleData() {
     stars: 3,
     repos: 6,
     followers: 2,
-    privateContributions: 0,
+    privateContributions: 812,
     tokenKind: 'sample',
     languages: [
       { name: 'Python', size: 46 },
