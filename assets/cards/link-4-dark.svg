@@ -20,8 +20,8 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @keyframes sweep{0%{transform:translateX(0)}14%,100%{transform:translateX(1400px)}}
 @keyframes reveal{0%{transform:translateX(-900px)}10%,100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
-<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
-<rect x="6" y="6" width="278" height="68" rx="10" fill="none" stroke="#A98F8B" stroke-dasharray="5 5" opacity=".6"/>
-<g class="pop" style="animation-delay:0.2s"><g transform="translate(22 26) scale(1.1666666666666667)" fill="none" stroke="#FBF3EC" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" stroke-linejoin="round"/></g></g>
-<g class="fade" style="animation-delay:0.4s"><text x="66" y="37" font-size="15" font-weight="700" fill="#FBF3EC">E-mail</text><text x="66" y="58" font-size="13" fill="#A98F8B">a definir</text></g>
+<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#131411" stroke="#2A2B25"/>
+<rect x="6" y="6" width="278" height="68" rx="10" fill="none" stroke="#A19E90" stroke-dasharray="5 5" opacity=".6"/>
+<g class="pop" style="animation-delay:0.2s"><g transform="translate(22 26) scale(1.1666666666666667)" fill="none" stroke="#F1EFE6" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" stroke-linejoin="round"/></g></g>
+<g class="fade" style="animation-delay:0.4s"><text x="66" y="37" font-size="15" font-weight="700" fill="#F1EFE6">E-mail</text><text x="66" y="58" font-size="13" fill="#A19E90">a definir</text></g>
 </svg>

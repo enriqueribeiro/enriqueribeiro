@@ -20,9 +20,9 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @keyframes sweep{0%{transform:translateX(0)}14%,100%{transform:translateX(1400px)}}
 @keyframes reveal{0%{transform:translateX(-900px)}10%,100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
-<rect x="0.5" y="0.5" width="1279" height="63" rx="14" fill="#FBF3EC" stroke="#EAD3CC"/>
-<rect x="28" y="27" width="10" height="10" rx="2" fill="#E1141A"/>
-<text x="48" y="37" font-size="15" class="b" fill="#1E0B0C">projetos</text>
-<text x="133.5" y="37" font-size="13" fill="#7A5E5A">ls ~/repos --public  0</text>
+<rect x="0.5" y="0.5" width="1279" height="63" rx="14" fill="#F7F5EE" stroke="#E2DED0"/>
+<rect x="28" y="27" width="10" height="10" rx="2" fill="#5A7520"/>
+<text x="48" y="37" font-size="15" class="b" fill="#1D1E16">projetos</text>
+<text x="133.5" y="37" font-size="13" fill="#6E6B5C">ls ~/repos --public  0</text>
 
 </svg>

@@ -1,25 +1,34 @@
-// Cores (light / dark) da especificação do Notion.
+// Paleta musgo + neutro: verde só nos dados (nome, streak, stats, linguagens, barra);
+// foto, fundos e textos em cinza e creme.
 export const THEMES = {
   light: {
     name: 'light',
-    card: '#FBF3EC',
-    border: '#EAD3CC',
-    text: '#1E0B0C',
-    sub: '#7A5E5A',
+    card: '#F7F5EE',
+    border: '#E2DED0',
+    text: '#1D1E16',
+    sub: '#6E6B5C',
     // vazio -> cheio
-    sq: ['#F1E2DD', '#F7C6BF', '#F08A80', '#E1141A', '#9A0B10'],
-    accent: '#E1141A',
-    tile: '#F6E9E2',
+    sq: ['#E8E6DA', '#C9D3A5', '#99B05A', '#5A7520', '#34460F'],
+    accent: '#5A7520',
+    hot: '#1D1E16',
+    tile: '#EFECE2',
+    photo: ['#ECE9DE', '#D3CFBF', '#A9A493', '#6F6B5C', '#2E2D26'],
+    bg: ['#ECE9DE', '#E5E1D5', '#DDD9CB'],
+    lang: ['#5A7520', '#99B05A', '#8C8A7C', '#BDB8A6', '#D8D4C4'],
   },
   dark: {
     name: 'dark',
-    card: '#140A0B',
-    border: '#2E1A1C',
-    text: '#FBF3EC',
-    sub: '#A98F8B',
-    sq: ['#24100F', '#5A0D12', '#9A1218', '#E1141A', '#FF5A5E'],
-    accent: '#E1141A',
-    tile: '#1D0F10',
+    card: '#131411',
+    border: '#2A2B25',
+    text: '#F1EFE6',
+    sub: '#A19E90',
+    sq: ['#22231E', '#3A4A1E', '#566E24', '#7A9A30', '#B3CF62'],
+    accent: '#9DB85A',
+    hot: '#E8E2CC',
+    tile: '#1A1B17',
+    photo: ['#1C1D19', '#34352F', '#5A5A50', '#8C8A7C', '#D8D4C4'],
+    bg: ['#1C1D19', '#23241F', '#2C2D27'],
+    lang: ['#7A9A30', '#B3CF62', '#8C8A7C', '#5A5A50', '#3E3F37'],
   },
 };
 

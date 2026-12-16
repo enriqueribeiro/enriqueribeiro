@@ -20,7 +20,7 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @keyframes sweep{0%{transform:translateX(0)}14%,100%{transform:translateX(1400px)}}
 @keyframes reveal{0%{transform:translateX(-900px)}10%,100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
-<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
-<g class="pop" style="animation-delay:0.2s"><g transform="translate(22 26) scale(1.1666666666666667)" fill="none" stroke="#FBF3EC" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5v6M7.5 7.3v.2M11.5 16.5v-6M11.5 13.2c0-1.7 1.1-2.7 2.5-2.7s2.5 1 2.5 2.7v3.3"/></g></g>
-<g class="fade" style="animation-delay:0.4s"><text x="66" y="37" font-size="15" font-weight="700" fill="#FBF3EC">LinkedIn</text><text x="66" y="58" font-size="13" fill="#A98F8B">in/enriqueeribeiro</text></g>
+<rect x="0.5" y="0.5" width="289" height="79" rx="14" fill="#131411" stroke="#2A2B25"/>
+<g class="pop" style="animation-delay:0.2s"><g transform="translate(22 26) scale(1.1666666666666667)" fill="none" stroke="#F1EFE6" stroke-width="1.6" stroke-linecap="round"><rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5v6M7.5 7.3v.2M11.5 16.5v-6M11.5 13.2c0-1.7 1.1-2.7 2.5-2.7s2.5 1 2.5 2.7v3.3"/></g></g>
+<g class="fade" style="animation-delay:0.4s"><text x="66" y="37" font-size="15" font-weight="700" fill="#F1EFE6">LinkedIn</text><text x="66" y="58" font-size="13" fill="#A19E90">in/enriqueeribeiro</text></g>
 </svg>

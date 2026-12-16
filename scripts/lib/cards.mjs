@@ -43,7 +43,7 @@ export async function avatarGrid(file, crop, mask, N = 40) {
 
 export async function header({ theme, cfg, grid }) {
   const T = 13;
-  const sh = shades(theme, 7);
+  const sh = shades({ sq: theme.photo || theme.sq }, 7);
   const parts = [];
   const N = 40;
   const ax = 36, ay = 40, cell = 8.6, sz = 7.3;
@@ -77,7 +77,7 @@ export async function header({ theme, cfg, grid }) {
       const lvl = v < 0.62 ? 0 : v < 0.9 ? 1 : 2;
       const px = r2(gx + x * c), py = r2(gy0 + y * c);
       base.push(
-        `<rect class="pop" ${delay(x * 0.018 + rand() * 0.15)} x="${px}" y="${py}" width="${r2(s)}" height="${r2(s)}" rx="2.5" fill="${theme.sq[lvl]}"/>`,
+        `<rect class="pop" ${delay(x * 0.018 + rand() * 0.15)} x="${px}" y="${py}" width="${r2(s)}" height="${r2(s)}" rx="2.5" fill="${(theme.bg || theme.sq)[lvl]}"/>`,
       );
       if (pt.on.has(`${x - 2},${y - 2}`)) {
         const r = `x="${px}" y="${py}" width="${r2(s)}" height="${r2(s)}" rx="2.5"`;
@@ -204,7 +204,7 @@ export function stats({ theme, data }) {
 // ---------- 5. Languages ----------
 export function languages({ theme, data }) {
   const items = percentSquares(data.languages || []);
-  const colors = [theme.sq[4], theme.sq[3], theme.sq[2], theme.sq[1], theme.sub];
+  const colors = theme.lang || [theme.sq[4], theme.sq[3], theme.sq[2], theme.sq[1], theme.sub];
   const cell = 24, gap = 4, gx = 32, gy = 76;
   const owner = [];
   items.forEach((l, k) => {
@@ -274,7 +274,7 @@ export function streak({ theme, data }) {
   const st = lit.length ? Math.min(0.12, 3.6 / lit.length) : 0;
   lit.forEach((p, k) =>
     parts.push(
-      `<rect class="light" ${delay(1.9 + k * st)} x="${p.x - 1}" y="${p.y - 1}" width="${cell + 2}" height="${cell + 2}" rx="3.5" fill="${theme.sq[4]}" stroke="${theme.text}" stroke-width="1.2"/>`,
+      `<rect class="light" ${delay(1.9 + k * st)} x="${p.x - 1}" y="${p.y - 1}" width="${cell + 2}" height="${cell + 2}" rx="3.5" fill="${theme.hot || theme.sq[4]}" stroke="${theme.text}" stroke-width="1.2"/>`,
     ),
   );
   const px = 960;
@@ -378,7 +378,7 @@ export function footer({ theme }) {
   const n = 48, c = 18, g = 4.5;
   for (let i = 0; i < n; i++)
     parts.push(
-      `<rect class="pop" ${delay(1.3 + i * 0.04)} x="${r2(32 + i * (c + g))}" y="86" width="${c}" height="${c}" rx="3.5" fill="${theme.sq[i < n - 6 ? 3 : 4]}"/>`,
+      `<rect class="pop" ${delay(1.3 + i * 0.04)} x="${r2(32 + i * (c + g))}" y="86" width="${c}" height="${c}" rx="3.5" fill="${i < n - 6 ? theme.sq[3] : theme.hot || theme.sq[4]}"/>`,
     );
   parts.push(
     `<text class="fade" ${delay(3.2)} x="${r2(32 + n * (c + g) + 12)}" y="101" font-size="15" font-weight="700" fill="${theme.text}">100%</text>`,

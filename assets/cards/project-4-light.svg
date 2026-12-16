@@ -20,10 +20,10 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @keyframes sweep{0%{transform:translateX(0)}14%,100%{transform:translateX(1400px)}}
 @keyframes reveal{0%{transform:translateX(-900px)}10%,100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
-<rect x="0.5" y="0.5" width="629" height="189" rx="14" fill="#FBF3EC" stroke="#EAD3CC"/>
-<rect class="pop" style="animation-delay:0.2s" x="594" y="26" width="12" height="12" rx="2.5" fill="#9A0B10"/><rect class="pop" style="animation-delay:0.3s" x="578" y="26" width="12" height="12" rx="2.5" fill="#E1141A"/><rect class="pop" style="animation-delay:0.4s" x="562" y="26" width="12" height="12" rx="2.5" fill="#F08A80"/><rect class="pop" style="animation-delay:0.5s" x="546" y="26" width="12" height="12" rx="2.5" fill="#F7C6BF"/>
-<rect x="14" y="14" width="602" height="162" rx="10" fill="none" stroke="#7A5E5A" stroke-dasharray="6 6" opacity=".6"/>
-<text class="fade" style="animation-delay:0.3s" x="32" y="62" font-size="20" font-weight="700" fill="#7A5E5A">projeto 4: em breve</text>
-<text class="fade" style="animation-delay:0.5s" x="32" y="98" font-size="14" fill="#7A5E5A">Nenhum repositório público para mostrar aqui ainda.</text>
-<text class="fade" style="animation-delay:0.6s" x="32" y="120" font-size="14" fill="#7A5E5A">Quando publicar um, edite scripts/config.json.</text>
+<rect x="0.5" y="0.5" width="629" height="189" rx="14" fill="#F7F5EE" stroke="#E2DED0"/>
+<rect class="pop" style="animation-delay:0.2s" x="594" y="26" width="12" height="12" rx="2.5" fill="#34460F"/><rect class="pop" style="animation-delay:0.3s" x="578" y="26" width="12" height="12" rx="2.5" fill="#5A7520"/><rect class="pop" style="animation-delay:0.4s" x="562" y="26" width="12" height="12" rx="2.5" fill="#99B05A"/><rect class="pop" style="animation-delay:0.5s" x="546" y="26" width="12" height="12" rx="2.5" fill="#C9D3A5"/>
+<rect x="14" y="14" width="602" height="162" rx="10" fill="none" stroke="#6E6B5C" stroke-dasharray="6 6" opacity=".6"/>
+<text class="fade" style="animation-delay:0.3s" x="32" y="62" font-size="20" font-weight="700" fill="#6E6B5C">projeto 4: em breve</text>
+<text class="fade" style="animation-delay:0.5s" x="32" y="98" font-size="14" fill="#6E6B5C">Nenhum repositório público para mostrar aqui ainda.</text>
+<text class="fade" style="animation-delay:0.6s" x="32" y="120" font-size="14" fill="#6E6B5C">Quando publicar um, edite scripts/config.json.</text>
 </svg>
