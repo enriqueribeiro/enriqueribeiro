@@ -20,35 +20,35 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 @keyframes sweep{0%{transform:translateX(0)}14%,100%{transform:translateX(1400px)}}
 @keyframes reveal{0%{transform:translateX(-900px)}10%,100%{transform:translateX(0)}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style></defs>
-<rect x="0.5" y="0.5" width="629" height="379" rx="14" fill="#140A0B" stroke="#2E1A1C"/>
-<rect x="28" y="27" width="10" height="10" rx="2" fill="#E1141A"/>
-<text x="48" y="37" font-size="15" class="b" fill="#FBF3EC">stats</text>
-<text x="106.5" y="37" font-size="13" fill="#A98F8B">último ano</text>
-<rect class="drop" style="animation-delay:0.3s" x="56" y="314" width="62" height="14" rx="3" fill="#560D12"/>
-<rect class="drop" style="animation-delay:0.37s" x="56" y="296" width="62" height="14" rx="3" fill="#690E13"/>
-<rect class="drop" style="animation-delay:0.44s" x="56" y="278" width="62" height="14" rx="3" fill="#7C1015"/>
-<rect class="drop" style="animation-delay:0.51s" x="56" y="260" width="62" height="14" rx="3" fill="#901117"/>
-<rect class="drop" style="animation-delay:0.58s" x="56" y="242" width="62" height="14" rx="3" fill="#A51218"/>
-<rect class="drop" style="animation-delay:0.65s" x="56" y="224" width="62" height="14" rx="3" fill="#BB1319"/>
-<rect class="drop" style="animation-delay:0.72s" x="56" y="206" width="62" height="14" rx="3" fill="#D1141A"/>
-<rect class="drop" style="animation-delay:0.79s" x="56" y="188" width="62" height="14" rx="3" fill="#E3191F"/>
-<text class="fade" style="animation-delay:1.06s" x="87" y="176" font-size="19" font-weight="700" text-anchor="middle" fill="#FBF3EC">5</text>
-<rect x="50" y="332" width="74" height="2" fill="#2E1A1C"/>
-<text x="87" y="358" font-size="13" text-anchor="middle" fill="#A98F8B">commits</text>
-<text class="fade" style="animation-delay:0.8s" x="201" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#FBF3EC">0</text>
-<rect x="164" y="332" width="74" height="2" fill="#2E1A1C"/>
-<text x="201" y="358" font-size="13" text-anchor="middle" fill="#A98F8B">PRs</text>
-<text class="fade" style="animation-delay:1.1s" x="315" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#FBF3EC">0</text>
-<rect x="278" y="332" width="74" height="2" fill="#2E1A1C"/>
-<text x="315" y="358" font-size="13" text-anchor="middle" fill="#A98F8B">issues</text>
-<text class="fade" style="animation-delay:1.4s" x="429" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#FBF3EC">0</text>
-<rect x="392" y="332" width="74" height="2" fill="#2E1A1C"/>
-<text x="429" y="358" font-size="13" text-anchor="middle" fill="#A98F8B">stars</text>
-<rect class="drop" style="animation-delay:1.5s" x="512" y="314" width="62" height="14" rx="3" fill="#560D12"/>
-<rect class="drop" style="animation-delay:1.57s" x="512" y="296" width="62" height="14" rx="3" fill="#690E13"/>
-<rect class="drop" style="animation-delay:1.64s" x="512" y="278" width="62" height="14" rx="3" fill="#7C1015"/>
-<text class="fade" style="animation-delay:1.91s" x="543" y="266" font-size="19" font-weight="700" text-anchor="middle" fill="#FBF3EC">1</text>
-<rect x="506" y="332" width="74" height="2" fill="#2E1A1C"/>
-<text x="543" y="358" font-size="13" text-anchor="middle" fill="#A98F8B">repos</text>
-<text x="28" y="64" font-size="12" fill="#A98F8B">só públicos · +2.351 contribuições privadas</text>
+<rect x="0.5" y="0.5" width="629" height="379" rx="14" fill="#131411" stroke="#2A2B25"/>
+<rect x="28" y="27" width="10" height="10" rx="2" fill="#9DB85A"/>
+<text x="48" y="37" font-size="15" class="b" fill="#F1EFE6">stats</text>
+<text x="106.5" y="37" font-size="13" fill="#A19E90">último ano</text>
+<rect class="drop" style="animation-delay:0.3s" x="56" y="314" width="62" height="14" rx="3" fill="#38471E"/>
+<rect class="drop" style="animation-delay:0.37s" x="56" y="296" width="62" height="14" rx="3" fill="#40521F"/>
+<rect class="drop" style="animation-delay:0.44s" x="56" y="278" width="62" height="14" rx="3" fill="#495D21"/>
+<rect class="drop" style="animation-delay:0.51s" x="56" y="260" width="62" height="14" rx="3" fill="#526823"/>
+<rect class="drop" style="animation-delay:0.58s" x="56" y="242" width="62" height="14" rx="3" fill="#5C7526"/>
+<rect class="drop" style="animation-delay:0.65s" x="56" y="224" width="62" height="14" rx="3" fill="#67822A"/>
+<rect class="drop" style="animation-delay:0.72s" x="56" y="206" width="62" height="14" rx="3" fill="#72902D"/>
+<rect class="drop" style="animation-delay:0.79s" x="56" y="188" width="62" height="14" rx="3" fill="#7E9E34"/>
+<text class="fade" style="animation-delay:1.06s" x="87" y="176" font-size="19" font-weight="700" text-anchor="middle" fill="#F1EFE6">5</text>
+<rect x="50" y="332" width="74" height="2" fill="#2A2B25"/>
+<text x="87" y="358" font-size="13" text-anchor="middle" fill="#A19E90">commits</text>
+<text class="fade" style="animation-delay:0.8s" x="201" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#F1EFE6">0</text>
+<rect x="164" y="332" width="74" height="2" fill="#2A2B25"/>
+<text x="201" y="358" font-size="13" text-anchor="middle" fill="#A19E90">PRs</text>
+<text class="fade" style="animation-delay:1.1s" x="315" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#F1EFE6">0</text>
+<rect x="278" y="332" width="74" height="2" fill="#2A2B25"/>
+<text x="315" y="358" font-size="13" text-anchor="middle" fill="#A19E90">issues</text>
+<text class="fade" style="animation-delay:1.4s" x="429" y="320" font-size="19" font-weight="700" text-anchor="middle" fill="#F1EFE6">0</text>
+<rect x="392" y="332" width="74" height="2" fill="#2A2B25"/>
+<text x="429" y="358" font-size="13" text-anchor="middle" fill="#A19E90">stars</text>
+<rect class="drop" style="animation-delay:1.5s" x="512" y="314" width="62" height="14" rx="3" fill="#38471E"/>
+<rect class="drop" style="animation-delay:1.57s" x="512" y="296" width="62" height="14" rx="3" fill="#40521F"/>
+<rect class="drop" style="animation-delay:1.64s" x="512" y="278" width="62" height="14" rx="3" fill="#495D21"/>
+<text class="fade" style="animation-delay:1.91s" x="543" y="266" font-size="19" font-weight="700" text-anchor="middle" fill="#F1EFE6">1</text>
+<rect x="506" y="332" width="74" height="2" fill="#2A2B25"/>
+<text x="543" y="358" font-size="13" text-anchor="middle" fill="#A19E90">repos</text>
+<text x="28" y="64" font-size="12" fill="#A19E90">só públicos · +2.351 contribuições privadas</text>
 </svg>
