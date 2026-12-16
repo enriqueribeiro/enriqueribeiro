@@ -28,5 +28,5 @@ Configuração única no repositório:
 
 ## Editar conteúdo
 
-Tudo fica em `scripts/config.json`: texto do cabeçalho, commits do "sobre", stack, projetos e links.
+Tudo fica em `scripts/config.json`: texto do cabeçalho (com `header.photo` para mostrar a foto e `header.nameHeight` para a altura do nome), commits do "sobre", stack, projetos e links.
 Para um projeto, troque `{"placeholder": true}` por `{"repo": "nome-do-repo", "description": "...", "language": "Python"}` (o link vai para github.com/enriqueribeiro/nome-do-repo; use `name` e `url` para outro título ou endereço).

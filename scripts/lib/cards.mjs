@@ -45,11 +45,13 @@ export async function header({ theme, cfg, grid }) {
   const T = 13;
   const sh = shades({ sq: theme.photo || theme.sq }, 7);
   const parts = [];
+  const photo = cfg.header?.photo !== false;
+  const nameH = cfg.header?.nameHeight ?? 240;
   const N = 40;
   const ax = 36, ay = 40, cell = 8.6, sz = 7.3;
   // Avatar: entra em diagonais (cada diagonal é um grupo).
   const diag = new Map();
-  grid.forEach((v, i) => {
+  if (photo) grid.forEach((v, i) => {
     const x = i % N, y = Math.floor(i / N);
     let lvl = 0;
     if (v !== null) lvl = theme.name === 'light' ? Math.round((1 - v) * 6) : Math.round(v ** 1.9 * 6);
@@ -63,9 +65,12 @@ export async function header({ theme, cfg, grid }) {
 
   // Nome: grade de contribuição aleatória, depois as letras acendem.
   const pt = pixelText(cfg.headerName);
-  const cols = pt.cols + 4, rows = pt.rows + 4;
-  const gx0 = 418, gw = FULL - gx0 - 36;
-  const c = Math.min(gw / cols, 240 / rows);
+  const rows = pt.rows + 4;
+  const gx0 = photo ? 418 : 36, gw = FULL - gx0 - 36;
+  // Sem foto, a grade ocupa a largura toda e as letras ficam à esquerda.
+  let cols = pt.cols + 4;
+  const c = Math.min(gw / cols, nameH / rows);
+  if (!photo) cols = Math.floor(gw / c);
   const s = c * 0.8;
   const gy0 = 44;
   const gx = gx0 + (gw - cols * c) / 2;
@@ -99,7 +104,7 @@ export async function header({ theme, cfg, grid }) {
     `<g class="fade" ${delay(2.9)}><rect x="${gx}" y="${r2(ty + 22)}" width="10" height="10" rx="2" fill="${theme.accent}"/><text x="${gx + 20}" y="${r2(ty + 32)}" font-size="16" fill="${theme.sub}">${esc(cfg.location)}  ·  @${esc(cfg.username)}</text></g>`,
   );
   return card({
-    w: FULL, h: 420, theme, T, defs, body: parts.join('\n'),
+    w: FULL, h: photo ? 420 : Math.round(ty + 32 + 40), theme, T, defs, body: parts.join('\n'),
     label: `${cfg.headerName}: ${cfg.role}, ${cfg.location}`,
   });
 }
