@@ -1,0 +1,183 @@
+{
+  "username": "enriqueribeiro",
+  "headerName": "ENRIQUE",
+  "role": "Full-stack dev who turns manual processes into products",
+  "location": "Goiânia, Brazil",
+  "header": {
+    "photo": false,
+    "nameHeight": 110
+  },
+  "avatar": {
+    "file": "assets/avatar.jpg",
+    "crop": {
+      "left": 0.21,
+      "top": 0.1,
+      "size": 0.58
+    },
+    "mask": {
+      "cx": 0.5,
+      "cy": 0.47,
+      "rx": 0.46,
+      "ry": 0.56
+    }
+  },
+  "about": [
+    {
+      "message": "building AtivuZx: full-stack asset management from scratch",
+      "date": "now"
+    },
+    {
+      "message": "FilezPlatform: multi-tenant document SaaS with workers and webhooks",
+      "date": "now"
+    },
+    {
+      "message": "Cancellation Form: churn wizard with a resilient queue",
+      "date": "now"
+    },
+    {
+      "message": "TermoApp: took a 100% manual process out of the spreadsheet, award-winning at Pacto",
+      "date": "award"
+    },
+    {
+      "message": "Support Screen (ZW): enterprise Java in continuous production",
+      "date": "2021"
+    },
+    {
+      "message": "init: full-stack dev in Goiânia, Python/Java + Next.js + Docker",
+      "date": "init"
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "python"
+    },
+    {
+      "name": "FastAPI",
+      "icon": "fastapi"
+    },
+    {
+      "name": "Flask",
+      "icon": "flask"
+    },
+    {
+      "name": "Java",
+      "icon": "openjdk"
+    },
+    {
+      "name": "Rust",
+      "icon": "rust"
+    },
+    {
+      "name": "Next.js",
+      "icon": "nextdotjs"
+    },
+    {
+      "name": "TypeScript",
+      "icon": "typescript"
+    },
+    {
+      "name": "JavaScript",
+      "icon": "javascript"
+    },
+    {
+      "name": "Tailwind",
+      "icon": "tailwindcss"
+    },
+    {
+      "name": "Docker",
+      "icon": "docker"
+    },
+    {
+      "name": "PostgreSQL",
+      "icon": "postgresql"
+    },
+    {
+      "name": "Redis",
+      "icon": "redis"
+    },
+    {
+      "name": "Celery",
+      "icon": "celery"
+    },
+    {
+      "name": "Git",
+      "icon": "git"
+    },
+    {
+      "name": "Playwright",
+      "icon": "line:play"
+    },
+    {
+      "name": "Cypress",
+      "icon": "cypress"
+    }
+  ],
+  "projects": [
+    {
+      "name": "AtivuZx",
+      "description": "Multi-tenant IT asset management: assets, custody with digital signature, tickets, purchasing and inventory.",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "PostgreSQL"
+      ]
+    },
+    {
+      "name": "FilezPlatform",
+      "description": "Multi-tenant SaaS for document generation and automation, with workers, webhooks and a task queue.",
+      "tags": [
+        "FastAPI",
+        "Celery",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Support Screen",
+      "description": "ZW support screen in enterprise Java, kept in continuous production since 2021.",
+      "tags": [
+        "Java"
+      ]
+    },
+    {
+      "name": "TermoApp",
+      "description": "Generates equipment delivery forms from a spreadsheet, as PDFs for digital signature. Pacto award winner.",
+      "tags": [
+        "Flask",
+        "Redis"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "handle": "@rrickr",
+      "url": "https://instagram.com/rrickr",
+      "icon": "instagram"
+    },
+    {
+      "label": "GitHub",
+      "handle": "@enriqueribeiro",
+      "url": "https://github.com/enriqueribeiro",
+      "icon": "github"
+    },
+    {
+      "label": "LinkedIn",
+      "handle": "in/enriqueeribeiro",
+      "url": "https://www.linkedin.com/in/enriqueeribeiro",
+      "icon": "line:linkedin"
+    },
+    {
+      "label": "E-mail",
+      "handle": "TBD",
+      "url": "",
+      "icon": "line:mail",
+      "placeholder": true
+    }
+  ],
+  "languages": {
+    "exclude": [
+      "enriqueribeiro"
+    ]
+  }
+}
