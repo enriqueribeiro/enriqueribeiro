@@ -306,7 +306,7 @@ export function streak({ theme, data }) {
 // ---------- 7. Projects ----------
 export function projectsTitle({ theme, count }) {
   return card({
-    w: FULL, h: 64, theme, T: 10, title: 'projetos', command: `ls ~/repos --public  ${count}`, body: '',
+    w: FULL, h: 64, theme, T: 10, title: 'projetos', command: `ls ~/projetos  ${count}`, body: '',
     label: 'Projetos',
   });
 }
@@ -322,24 +322,25 @@ function wrap(text, max) {
   return lines;
 }
 
-export function project({ theme, p, i }) {
+export function project({ theme, p, i, full = false }) {
   const h = 190;
+  const W = full ? FULL : HALF;
   const parts = [];
   const sq = [4, 3, 2, 1].map((l, k) =>
-    `<rect class="pop" ${delay(0.2 + k * 0.1)} x="${HALF - 36 - k * 16}" y="26" width="12" height="12" rx="2.5" fill="${theme.sq[l]}"/>`,
+    `<rect class="pop" ${delay(0.2 + k * 0.1)} x="${W - 36 - k * 16}" y="26" width="12" height="12" rx="2.5" fill="${theme.sq[l]}"/>`,
   );
   parts.push(sq.join(''));
   if (p.placeholder) {
     parts.push(
-      `<rect x="14" y="14" width="${HALF - 28}" height="${h - 28}" rx="10" fill="none" stroke="${theme.sub}" stroke-dasharray="6 6" opacity=".6"/>`,
+      `<rect x="14" y="14" width="${W - 28}" height="${h - 28}" rx="10" fill="none" stroke="${theme.sub}" stroke-dasharray="6 6" opacity=".6"/>`,
       `<text class="fade" ${delay(0.3)} x="32" y="62" font-size="20" font-weight="700" fill="${theme.sub}">projeto ${i + 1}: em breve</text>`,
       `<text class="fade" ${delay(0.5)} x="32" y="98" font-size="14" fill="${theme.sub}">Nenhum repositório público para mostrar aqui ainda.</text>`,
       `<text class="fade" ${delay(0.6)} x="32" y="120" font-size="14" fill="${theme.sub}">Quando publicar um, edite scripts/config.json.</text>`,
     );
-    return card({ w: HALF, h, theme, T: 10, body: parts.join('\n'), label: `Projeto ${i + 1}: em breve` });
+    return card({ w: W, h, theme, T: 10, body: parts.join('\n'), label: `Projeto ${i + 1}: em breve` });
   }
   parts.push(`<text class="fade" ${delay(0.2)} x="28" y="50" font-size="20" font-weight="700" fill="${theme.text}">${esc(p.name)}</text>`);
-  wrap(p.description || '', 60).slice(0, 2).forEach((l, k) =>
+  wrap(p.description || '', full ? 110 : 60).slice(0, 2).forEach((l, k) =>
     parts.push(`<text class="fade" ${delay(0.4 + k * 0.1)} x="28" y="${86 + k * 22}" font-size="14" fill="${theme.sub}">${esc(l)}</text>`),
   );
   let x = 28;
@@ -356,7 +357,7 @@ export function project({ theme, p, i }) {
     );
     x += w + 8;
   });
-  return card({ w: HALF, h, theme, T: 10, body: parts.join('\n'), label: `${p.name}: ${p.description || ''}` });
+  return card({ w: W, h, theme, T: 10, body: parts.join('\n'), label: `${p.name}: ${p.description || ''}` });
 }
 
 // ---------- 8. Links ----------

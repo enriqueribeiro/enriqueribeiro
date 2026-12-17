@@ -21,8 +21,8 @@ try {
 }
 
 const grid = await C.avatarGrid(join(root, cfg.avatar.file), cfg.avatar.crop, cfg.avatar.mask);
-const projects = cfg.projects.slice(0, 4).map((p) => (p.placeholder ? p : { ...p, name: p.name || p.repo }));
-while (projects.length < 4) projects.push({ placeholder: true });
+const projects = cfg.projects.map((p) => (p.placeholder ? p : { ...p, name: p.name || p.repo }));
+while (projects.length < 2) projects.push({ placeholder: true });
 const publicCount = projects.filter((p) => !p.placeholder).length;
 
 const files = [];
@@ -39,7 +39,7 @@ for (const theme of Object.values(THEMES)) {
   await put('languages', await C.languages({ theme, data }));
   await put('streak', await C.streak({ theme, data }));
   await put('projects', await C.projectsTitle({ theme, count: publicCount }));
-  for (const [i, p] of projects.entries()) await put(`project-${i + 1}`, await C.project({ theme, p, i }));
+  for (const [i, p] of projects.entries()) await put(`project-${i + 1}`, await C.project({ theme, p, i, full: projects.length % 2 === 1 && i === projects.length - 1 }));
   for (const [i, l] of cfg.links.entries()) await put(`link-${i + 1}`, await C.link({ theme, l }));
   await put('footer', await C.footer({ theme }));
 }
@@ -51,13 +51,15 @@ const linkTo = (url, inner) => (url ? `<a href="${url}">${inner}</a>` : inner);
 
 const projectCards = projects.map((p, i) =>
   linkTo(
-    p.placeholder ? '' : p.url || `https://github.com/${cfg.username}/${p.repo}`,
-    pic(`project-${i + 1}`, p.placeholder ? `Projeto ${i + 1}: em breve` : `${p.name}: ${p.description || ''}`, '49%'),
+    p.placeholder || (!p.url && !p.repo) ? '' : p.url || `https://github.com/${cfg.username}/${p.repo}`,
+    pic(`project-${i + 1}`, p.placeholder ? `Projeto ${i + 1}: em breve` : `${p.name}: ${p.description || ''}`, projects.length % 2 === 1 && i === projects.length - 1 ? '100%' : '49%'),
   ),
 );
 const linkCards = cfg.links.map((l, i) =>
   linkTo(l.placeholder ? '' : l.url, pic(`link-${i + 1}`, `${l.label} ${l.handle}`, '23%')),
 );
+
+const projectRows = projectCards.reduce((rows, c, i) => (i % 2 ? rows[rows.length - 1].push(c) : rows.push([c]), rows), []).map((r) => r.join(' ')).join('\n');
 
 const readme = `<!-- Gerado por scripts/render.mjs. Edite scripts/config.json, não este arquivo. -->
 <div align="center">
@@ -74,8 +76,7 @@ ${pic('streak', 'Contribuições no último ano e sequências', '100%')}
 
 ${pic('projects', 'Projetos', '100%')}
 
-${projectCards[0]} ${projectCards[1]}
-${projectCards[2]} ${projectCards[3]}
+${projectRows}
 
 ${linkCards.join(' ')}
 

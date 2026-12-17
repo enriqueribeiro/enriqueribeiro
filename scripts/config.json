@@ -111,16 +111,41 @@
   ],
   "projects": [
     {
-      "placeholder": true
+      "name": "AtivuZx",
+      "description": "Gestão patrimonial de TI multi-tenant: ativos, custódia com assinatura digital, chamados, compras e estoque.",
+      "tags": [
+        "FastAPI",
+        "Next.js",
+        "PostgreSQL"
+      ]
     },
     {
-      "placeholder": true
+      "name": "FilezPlatform",
+      "description": "SaaS multi-tenant de geração e automação de documentos, com workers, webhooks e fila de tarefas.",
+      "tags": [
+        "FastAPI",
+        "Celery",
+        "Redis"
+      ]
     },
     {
-      "placeholder": true
+      "name": "Formulário de Cancelamento",
+      "description": "Wizard de cancelamento (churn) com fila resiliente para não perder nenhum pedido."
     },
     {
-      "placeholder": true
+      "name": "TermoApp",
+      "description": "Gera termos de entrega de equipamentos a partir de planilha, em PDF para assinatura digital. Premiado na Pacto.",
+      "tags": [
+        "Flask",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Tela de Apoio",
+      "description": "Tela do ZW em Java corporativo, mantida em produção contínua desde 2021.",
+      "tags": [
+        "Java"
+      ]
     }
   ],
   "links": [
