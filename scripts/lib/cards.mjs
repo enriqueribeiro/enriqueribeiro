@@ -139,8 +139,8 @@ export function about({ theme, cfg }) {
     parts.push(`<g class="pop" ${delay(d)}>${dot}</g><g class="fade" ${delay(d + 0.05)}>${line}</g>`);
   });
   return card({
-    w: FULL, h, theme, T: 12, title: 'sobre', command: 'git log --graph', body: parts.join('\n'),
-    label: 'Sobre mim: ' + items.map((i) => i.message).join('; '),
+    w: FULL, h, theme, T: 12, title: 'about', command: 'git log --graph', body: parts.join('\n'),
+    label: 'About me: ' + items.map((i) => i.message).join('; '),
   });
 }
 
@@ -171,7 +171,7 @@ export function stats({ theme, data }) {
     ['PRs', data.prs],
     ['issues', data.issues],
     // Contribuições em repos privados (o GITHUB_TOKEN só enxerga o total).
-    ...(data.privateContributions > 0 ? [['privadas', data.privateContributions]] : []),
+    ...(data.privateContributions > 0 ? [['private', data.privateContributions]] : []),
     ['stars', data.stars],
     ['repos', data.repos],
   ];
@@ -200,11 +200,11 @@ export function stats({ theme, data }) {
   });
   if (data.privateContributions > 0)
     parts.push(
-      `<text x="28" y="64" font-size="12" fill="${theme.sub}">commits, PRs e issues só de repos públicos; privadas = repos privados</text>`,
+      `<text x="28" y="64" font-size="12" fill="${theme.sub}">commits, PRs and issues from public repos only; private = private repos</text>`,
     );
   return card({
-    w: HALF, h: 380, theme, T: 12, title: 'stats', command: 'último ano', body: parts.join('\n'), sample: data.sample,
-    label: 'Stats do último ano: ' + items.map(([k, v]) => `${v} ${k}`).join(', '),
+    w: HALF, h: 380, theme, T: 12, title: 'stats', command: 'last year', body: parts.join('\n'), sample: data.sample,
+    label: 'Stats for the last year: ' + items.map(([k, v]) => `${v} ${k}`).join(', '),
   });
 }
 
@@ -238,14 +238,14 @@ export function languages({ theme, data }) {
       );
     });
   } else {
-    ['Sem código em repositórios', 'públicos ainda.', '', 'Configure PROFILE_TOKEN', 'para incluir os privados.'].forEach(
+    ['No code in public', 'repositories yet.', '', 'Set PROFILE_TOKEN', 'to include private ones.'].forEach(
       (t, k) => t && parts.push(`<text x="${lx}" y="${110 + k * 22}" font-size="13" fill="${theme.sub}">${t}</text>`),
     );
   }
   return card({
-    w: HALF, h: 380, theme, T: 12, title: 'linguagens', command: '1 quadrado = 1%', body: parts.join('\n'),
+    w: HALF, h: 380, theme, T: 12, title: 'languages', command: '1 square = 1%', body: parts.join('\n'),
     sample: data.sample,
-    label: 'Linguagens: ' + (items.map((l) => `${l.name} ${l.n}%`).join(', ') || 'sem dados públicos'),
+    label: 'Languages: ' + (items.map((l) => `${l.name} ${l.n}%`).join(', ') || 'no public data'),
   });
 }
 
@@ -285,29 +285,29 @@ export function streak({ theme, data }) {
     ),
   );
   const px = 960;
-  const range = (s) => (s.len ? `${fmtDate(s.start)} → ${fmtDate(s.end, true)}` : 'sem sequência ainda');
+  const range = (s) => (s.len ? `${fmtDate(s.start)} → ${fmtDate(s.end, true)}` : 'no streak yet');
   const block = (y, big, color, label, sub, d) =>
     `<g class="fade" ${delay(d)}><text x="${px}" y="${y}" font-size="20" font-weight="700" fill="${color}">${big}</text>` +
     `<text x="${px}" y="${y + 20}" font-size="13" fill="${theme.sub}">${label}</text>` +
     `<text x="${px}" y="${y + 38}" font-size="13" fill="${theme.sub}">${sub}</text></g>`;
   parts.push(
     `<g class="fade" ${delay(0.4)}><text x="${px}" y="92" font-size="32" font-weight="700" fill="${theme.text}">${fmtNum(data.calendar.total)}</text>` +
-      `<text x="${px}" y="114" font-size="13" fill="${theme.sub}">contribuições no último ano</text></g>`,
-    block(160, `${current.len} dias`, theme.text, 'sequência atual', range(current), 0.8),
-    block(234, `${longest.len} dias`, theme.accent, 'maior sequência', range(longest), 1.2),
+      `<text x="${px}" y="114" font-size="13" fill="${theme.sub}">contributions in the last year</text></g>`,
+    block(160, `${current.len} days`, theme.text, 'current streak', range(current), 0.8),
+    block(234, `${longest.len} days`, theme.accent, 'longest streak', range(longest), 1.2),
   );
   return card({
     w: FULL, h: 300, theme, T: 14, title: 'streak', command: 'git log --since="1 year ago"', body: parts.join('\n'),
     sample: data.sample,
-    label: `${data.calendar.total} contribuições no último ano; sequência atual ${current.len} dias; maior sequência ${longest.len} dias`,
+    label: `${data.calendar.total} contributions in the last year; current streak ${current.len} days; longest streak ${longest.len} days`,
   });
 }
 
 // ---------- 7. Projects ----------
 export function projectsTitle({ theme, count }) {
   return card({
-    w: FULL, h: 64, theme, T: 10, title: 'projetos', command: `ls ~/projetos  ${count}`, body: '',
-    label: 'Projetos',
+    w: FULL, h: 64, theme, T: 10, title: 'projects', command: `ls ~/projects  ${count}`, body: '',
+    label: 'Projects',
   });
 }
 
@@ -333,11 +333,11 @@ export function project({ theme, p, i, full = false }) {
   if (p.placeholder) {
     parts.push(
       `<rect x="14" y="14" width="${W - 28}" height="${h - 28}" rx="10" fill="none" stroke="${theme.sub}" stroke-dasharray="6 6" opacity=".6"/>`,
-      `<text class="fade" ${delay(0.3)} x="32" y="62" font-size="20" font-weight="700" fill="${theme.sub}">projeto ${i + 1}: em breve</text>`,
-      `<text class="fade" ${delay(0.5)} x="32" y="98" font-size="14" fill="${theme.sub}">Nenhum repositório público para mostrar aqui ainda.</text>`,
-      `<text class="fade" ${delay(0.6)} x="32" y="120" font-size="14" fill="${theme.sub}">Quando publicar um, edite scripts/config.json.</text>`,
+      `<text class="fade" ${delay(0.3)} x="32" y="62" font-size="20" font-weight="700" fill="${theme.sub}">project ${i + 1}: coming soon</text>`,
+      `<text class="fade" ${delay(0.5)} x="32" y="98" font-size="14" fill="${theme.sub}">No public repository to show here yet.</text>`,
+      `<text class="fade" ${delay(0.6)} x="32" y="120" font-size="14" fill="${theme.sub}">When one is published, edit scripts/config.json.</text>`,
     );
-    return card({ w: W, h, theme, T: 10, body: parts.join('\n'), label: `Projeto ${i + 1}: em breve` });
+    return card({ w: W, h, theme, T: 10, body: parts.join('\n'), label: `Project ${i + 1}: coming soon` });
   }
   parts.push(`<text class="fade" ${delay(0.2)} x="28" y="50" font-size="20" font-weight="700" fill="${theme.text}">${esc(p.name)}</text>`);
   wrap(p.description || '', full ? 110 : 60).slice(0, 2).forEach((l, k) =>

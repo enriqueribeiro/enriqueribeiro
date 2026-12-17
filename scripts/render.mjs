@@ -16,7 +16,7 @@ try {
   data = JSON.parse(await readFile(join(root, 'scripts/data/github.json'), 'utf8'));
   data.sample = false;
 } catch {
-  console.log('Sem scripts/data/github.json: usando dados de exemplo (os cards mostram o selo).');
+  console.log('No scripts/data/github.json: using sample data (cards show the badge).');
   data = sampleData();
 }
 
@@ -52,7 +52,7 @@ const linkTo = (url, inner) => (url ? `<a href="${url}">${inner}</a>` : inner);
 const projectCards = projects.map((p, i) =>
   linkTo(
     p.placeholder || (!p.url && !p.repo) ? '' : p.url || `https://github.com/${cfg.username}/${p.repo}`,
-    pic(`project-${i + 1}`, p.placeholder ? `Projeto ${i + 1}: em breve` : `${p.name}: ${p.description || ''}`, projects.length % 2 === 1 && i === projects.length - 1 ? '100%' : '49%'),
+    pic(`project-${i + 1}`, p.placeholder ? `Project ${i + 1}: coming soon` : `${p.name}: ${p.description || ''}`, projects.length % 2 === 1 && i === projects.length - 1 ? '100%' : '49%'),
   ),
 );
 const linkCards = cfg.links.map((l, i) =>
@@ -61,20 +61,20 @@ const linkCards = cfg.links.map((l, i) =>
 
 const projectRows = projectCards.reduce((rows, c, i) => (i % 2 ? rows[rows.length - 1].push(c) : rows.push([c]), rows), []).map((r) => r.join(' ')).join('\n');
 
-const readme = `<!-- Gerado por scripts/render.mjs. Edite scripts/config.json, não este arquivo. -->
+const readme = `<!-- Gerado por scripts/render.mjs. Edit scripts/config.json, not this file. -->
 <div align="center">
 
 ${pic('header', `${cfg.headerName}: ${cfg.role}, ${cfg.location}`, '100%')}
 
-${pic('about', 'Sobre mim, em formato git log', '100%')}
+${pic('about', 'About me, as a git log', '100%')}
 
 ${pic('stack', 'Stack: ' + cfg.stack.map((s) => s.name).join(', '), '100%')}
 
-${pic('stats', 'Stats do GitHub no último ano', '49%')} ${pic('languages', 'Linguagens mais usadas', '49%')}
+${pic('stats', 'GitHub stats for the last year', '49%')} ${pic('languages', 'Most used languages', '49%')}
 
-${pic('streak', 'Contribuições no último ano e sequências', '100%')}
+${pic('streak', 'Contributions in the last year and streaks', '100%')}
 
-${pic('projects', 'Projetos', '100%')}
+${pic('projects', 'Projects', '100%')}
 
 ${projectRows}
 
@@ -85,4 +85,4 @@ ${pic('footer', 'git push origin main: Everything up-to-date', '100%')}
 </div>
 `;
 await writeFile(join(root, 'README.md'), readme);
-console.log(`OK: ${files.length * 2} cards em assets/cards/ (${data.sample ? 'dados de exemplo' : 'dados reais'}) e README.md.`);
+console.log(`OK: ${files.length * 2} cards em assets/cards/ (${data.sample ? 'sample data' : 'real data'}) e README.md.`);

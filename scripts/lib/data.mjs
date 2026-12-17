@@ -1,16 +1,16 @@
 import { rng } from './svg.mjs';
 
-const MONTHS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 
 export function fmtDate(iso, withYear = false) {
   const [y, m, d] = iso.split('-').map(Number);
-  return `${d} ${MONTHS[m - 1]}${withYear ? ' ' + y : ''}`;
+  return `${MONTHS[m - 1]} ${d}${withYear ? ', ' + y : ''}`;
 }
 
 export const monthName = (m) => MONTHS[m];
 
 export function fmtNum(n) {
-  return new Intl.NumberFormat('pt-BR').format(n);
+  return new Intl.NumberFormat('en-US').format(n);
 }
 
 // Dados de exemplo, usados só quando não há scripts/data/github.json.

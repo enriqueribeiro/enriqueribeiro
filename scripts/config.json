@@ -1,8 +1,8 @@
 {
   "username": "enriqueribeiro",
   "headerName": "ENRIQUE",
-  "role": "FullStack dev que transforma processo manual em produto",
-  "location": "Goiânia, Brasil",
+  "role": "Full-stack dev who turns manual processes into products",
+  "location": "Goiânia, Brazil",
   "header": {
     "photo": false,
     "nameHeight": 110
@@ -23,27 +23,27 @@
   },
   "about": [
     {
-      "message": "construindo AtivuZx: gestão de ativos full-stack do zero",
-      "date": "agora"
+      "message": "building AtivuZx: full-stack asset management from scratch",
+      "date": "now"
     },
     {
-      "message": "FilezPlatform: SaaS multi-tenant de documentos, workers e webhooks",
-      "date": "agora"
+      "message": "FilezPlatform: multi-tenant document SaaS with workers and webhooks",
+      "date": "now"
     },
     {
-      "message": "Formulário de Cancelamento: wizard de churn com fila resiliente",
-      "date": "agora"
+      "message": "Cancellation Form: churn wizard with a resilient queue",
+      "date": "now"
     },
     {
-      "message": "TermoApp: tirou um processo 100% manual da planilha, premiado na Pacto",
-      "date": "prêmio"
+      "message": "TermoApp: took a 100% manual process out of the spreadsheet, award-winning at Pacto",
+      "date": "award"
     },
     {
-      "message": "Tela de Apoio (ZW): Java corporativo em produção contínua",
+      "message": "Support Screen (ZW): enterprise Java in continuous production",
       "date": "2021"
     },
     {
-      "message": "init: FullStack dev em Goiânia, Python/Java + Next.js + Docker",
+      "message": "init: full-stack dev in Goiânia, Python/Java + Next.js + Docker",
       "date": "init"
     }
   ],
@@ -97,6 +97,10 @@
       "icon": "redis"
     },
     {
+      "name": "Celery",
+      "icon": "celery"
+    },
+    {
       "name": "Git",
       "icon": "git"
     },
@@ -112,7 +116,7 @@
   "projects": [
     {
       "name": "AtivuZx",
-      "description": "Gestão patrimonial de TI multi-tenant: ativos, custódia com assinatura digital, chamados, compras e estoque.",
+      "description": "Multi-tenant IT asset management: assets, custody with digital signature, tickets, purchasing and inventory.",
       "tags": [
         "FastAPI",
         "Next.js",
@@ -121,7 +125,7 @@
     },
     {
       "name": "FilezPlatform",
-      "description": "SaaS multi-tenant de geração e automação de documentos, com workers, webhooks e fila de tarefas.",
+      "description": "Multi-tenant SaaS for document generation and automation, with workers, webhooks and a task queue.",
       "tags": [
         "FastAPI",
         "Celery",
@@ -129,15 +133,15 @@
       ]
     },
     {
-      "name": "Tela de Apoio",
-      "description": "Tela do ZW em Java corporativo, mantida em produção contínua desde 2021.",
+      "name": "Support Screen",
+      "description": "ZW support screen in enterprise Java, kept in continuous production since 2021.",
       "tags": [
         "Java"
       ]
     },
     {
       "name": "TermoApp",
-      "description": "Gera termos de entrega de equipamentos a partir de planilha, em PDF para assinatura digital. Premiado na Pacto.",
+      "description": "Generates equipment delivery forms from a spreadsheet, as PDFs for digital signature. Pacto award winner.",
       "tags": [
         "Flask",
         "Redis"
@@ -165,7 +169,7 @@
     },
     {
       "label": "E-mail",
-      "handle": "a definir",
+      "handle": "TBD",
       "url": "",
       "icon": "line:mail",
       "placeholder": true

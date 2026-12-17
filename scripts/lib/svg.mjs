@@ -88,7 +88,7 @@ export async function card({ w, h, theme, title, command, body, css = '', defs =
       );
   }
   if (sample) {
-    const t = 'dados de exemplo';
+    const t = 'sample data';
     const pw = t.length * 7.2 + 20;
     parts.push(
       `<g><rect x="${w - pw - 20}" y="20" width="${pw}" height="22" rx="11" fill="none" stroke="${theme.sub}" stroke-dasharray="3 3"/>` +
