@@ -129,8 +129,11 @@
       ]
     },
     {
-      "name": "Formulário de Cancelamento",
-      "description": "Wizard de cancelamento (churn) com fila resiliente para não perder nenhum pedido."
+      "name": "Tela de Apoio",
+      "description": "Tela do ZW em Java corporativo, mantida em produção contínua desde 2021.",
+      "tags": [
+        "Java"
+      ]
     },
     {
       "name": "TermoApp",
@@ -138,13 +141,6 @@
       "tags": [
         "Flask",
         "Redis"
-      ]
-    },
-    {
-      "name": "Tela de Apoio",
-      "description": "Tela do ZW em Java corporativo, mantida em produção contínua desde 2021.",
-      "tags": [
-        "Java"
       ]
     }
   ],
