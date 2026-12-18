@@ -36,7 +36,7 @@ jobs:
         run: node scripts/fetch.mjs
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          # Opcional: PAT para contar contribuições e linguagens de repos privados.
+          # Opcional: PAT para contar contribuições de repos privados.
           PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
 
       - name: Desenhar cards e README

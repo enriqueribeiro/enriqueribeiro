@@ -175,9 +175,26 @@
       "placeholder": true
     }
   ],
-  "languages": {
-    "exclude": [
-      "enriqueribeiro"
-    ]
+  "focus": {
+    "areas": [
+      {
+        "name": "sites and web apps",
+        "detail": "Next.js, TypeScript, Tailwind"
+      },
+      {
+        "name": "systems and back end",
+        "detail": "Python (FastAPI, Flask), Java"
+      },
+      {
+        "name": "automation",
+        "detail": "Celery, Redis, Playwright, Cypress"
+      },
+      {
+        "name": "DevOps",
+        "detail": "Docker, PostgreSQL, Git"
+      }
+    ],
+    "since": 2021,
+    "sinceNote": "Support Screen (ZW) in production"
   }
 }

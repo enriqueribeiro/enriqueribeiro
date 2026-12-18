@@ -7,7 +7,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stack-light.svg"><img src="assets/cards/stack-dark.svg" width="100%" alt="Stack: Python, FastAPI, Flask, Java, Rust, Next.js, TypeScript, JavaScript, Tailwind, Docker, PostgreSQL, Redis, Celery, Git, Playwright, Cypress"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg"><img src="assets/cards/stats-dark.svg" width="49%" alt="GitHub stats for the last year"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/languages-light.svg"><img src="assets/cards/languages-dark.svg" width="49%" alt="Most used languages"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg"><img src="assets/cards/stats-dark.svg" width="49%" alt="GitHub stats for the last year"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/focus-light.svg"><img src="assets/cards/focus-dark.svg" width="49%" alt="Focus: sites, systems and back end, automation and DevOps"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/streak-light.svg"><img src="assets/cards/streak-dark.svg" width="100%" alt="Current and longest contribution streaks"></picture>
 

@@ -23,7 +23,7 @@ One-time repository setup:
    - fine-grained with read access to all your repositories (Contents and Metadata).
 
    Save it in **Settings → Secrets and variables → Actions** as `PROFILE_TOKEN`.
-   Without it, the workflow uses `GITHUB_TOKEN`, which only sees public repositories: commits, PRs and languages from private repos are left out (only the private contribution total shows up).
+   Without it, the workflow uses `GITHUB_TOKEN`, which only sees public repositories: commits and PRs from private repos are left out (only the private contribution total shows up).
 3. On your GitHub profile, enable **Contribution settings → Private contributions**.
 
 ## Editing content

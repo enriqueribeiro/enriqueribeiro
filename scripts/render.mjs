@@ -36,7 +36,7 @@ for (const theme of Object.values(THEMES)) {
   await put('about', await C.about({ theme, cfg }));
   await put('stack', await C.stack({ theme, cfg }));
   await put('stats', await C.stats({ theme, data }));
-  await put('languages', await C.languages({ theme, data }));
+  await put('focus', await C.focus({ theme, cfg }));
   await put('streak', await C.streak({ theme, data }));
   await put('projects', await C.projectsTitle({ theme, count: publicCount }));
   for (const [i, p] of projects.entries()) await put(`project-${i + 1}`, await C.project({ theme, p, i, full: projects.length % 2 === 1 && i === projects.length - 1 }));
@@ -70,7 +70,7 @@ ${pic('about', 'About me, as a git log', '100%')}
 
 ${pic('stack', 'Stack: ' + cfg.stack.map((s) => s.name).join(', '), '100%')}
 
-${pic('stats', 'GitHub stats for the last year', '49%')} ${pic('languages', 'Most used languages', '49%')}
+${pic('stats', 'GitHub stats for the last year', '49%')} ${pic('focus', 'Focus: sites, systems and back end, automation and DevOps', '49%')}
 
 ${pic('streak', 'Current and longest contribution streaks', '100%')}
 
