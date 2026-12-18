@@ -9,7 +9,7 @@
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/stats-light.svg"><img src="assets/cards/stats-dark.svg" width="49%" alt="GitHub stats for the last year"></picture> <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/languages-light.svg"><img src="assets/cards/languages-dark.svg" width="49%" alt="Most used languages"></picture>
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/streak-light.svg"><img src="assets/cards/streak-dark.svg" width="100%" alt="Contributions in the last year and streaks"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/streak-light.svg"><img src="assets/cards/streak-dark.svg" width="100%" alt="Current and longest contribution streaks"></picture>
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/cards/projects-light.svg"><img src="assets/cards/projects-dark.svg" width="100%" alt="Projects"></picture>
 

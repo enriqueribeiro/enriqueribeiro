@@ -72,7 +72,7 @@ ${pic('stack', 'Stack: ' + cfg.stack.map((s) => s.name).join(', '), '100%')}
 
 ${pic('stats', 'GitHub stats for the last year', '49%')} ${pic('languages', 'Most used languages', '49%')}
 
-${pic('streak', 'Contributions in the last year and streaks', '100%')}
+${pic('streak', 'Current and longest contribution streaks', '100%')}
 
 ${pic('projects', 'Projects', '100%')}
 

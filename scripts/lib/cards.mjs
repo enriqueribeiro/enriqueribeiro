@@ -250,56 +250,23 @@ export function languages({ theme, data }) {
 }
 
 // ---------- 6. Streak ----------
+// Só os números da sequência; o gráfico de contribuições já existe no perfil do GitHub.
 export function streak({ theme, data }) {
-  const days = data.calendar.days;
-  const { longest, current } = streaks(days);
-  const cell = 13.4, step = 16.6, gx = 32, gy = 112;
-  const first = new Date(days[0].date + 'T00:00:00Z');
-  const offset = first.getUTCDay();
-  const parts = [];
-  const longestSet = new Set();
-  if (longest.len) {
-    for (let d = new Date(longest.start + 'T00:00:00Z'); d <= new Date(longest.end + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1))
-      longestSet.add(d.toISOString().slice(0, 10));
-  }
-  const lit = [];
-  let lastMonth = -1;
-  days.forEach((d, i) => {
-    const idx = i + offset;
-    const col = Math.floor(idx / 7), row = idx % 7;
-    const x = r2(gx + col * step), y = r2(gy + row * step);
-    const m = Number(d.date.slice(5, 7)) - 1;
-    if (row === 0 && m !== lastMonth && col < 52) {
-      parts.push(`<text x="${x}" y="${gy - 10}" font-size="11" fill="${theme.sub}">${monthName(m)}</text>`);
-      lastMonth = m;
-    }
-    parts.push(
-      `<rect class="pop" ${delay(col * 0.03)} x="${x}" y="${y}" width="${cell}" height="${cell}" rx="3" fill="${theme.sq[d.level]}"/>`,
-    );
-    if (longestSet.has(d.date)) lit.push({ x, y });
-  });
-  const st = lit.length ? Math.min(0.12, 3.6 / lit.length) : 0;
-  lit.forEach((p, k) =>
-    parts.push(
-      `<rect class="light" ${delay(1.9 + k * st)} x="${p.x - 1}" y="${p.y - 1}" width="${cell + 2}" height="${cell + 2}" rx="3.5" fill="${theme.hot || theme.sq[4]}" stroke="${theme.text}" stroke-width="1.2"/>`,
-    ),
-  );
-  const px = 960;
+  const { longest, current } = streaks(data.calendar.days);
   const range = (s) => (s.len ? `${fmtDate(s.start)} → ${fmtDate(s.end, true)}` : 'no streak yet');
-  const block = (y, big, color, label, sub, d) =>
-    `<g class="fade" ${delay(d)}><text x="${px}" y="${y}" font-size="20" font-weight="700" fill="${color}">${big}</text>` +
-    `<text x="${px}" y="${y + 20}" font-size="13" fill="${theme.sub}">${label}</text>` +
-    `<text x="${px}" y="${y + 38}" font-size="13" fill="${theme.sub}">${sub}</text></g>`;
-  parts.push(
-    `<g class="fade" ${delay(0.4)}><text x="${px}" y="92" font-size="32" font-weight="700" fill="${theme.text}">${fmtNum(data.calendar.total)}</text>` +
-      `<text x="${px}" y="114" font-size="13" fill="${theme.sub}">contributions in the last year</text></g>`,
-    block(160, `${current.len} days`, theme.text, 'current streak', range(current), 0.8),
-    block(234, `${longest.len} days`, theme.accent, 'longest streak', range(longest), 1.2),
-  );
+  const unit = (n) => (n === 1 ? 'day' : 'days');
+  const block = (x, s, color, label, d) =>
+    `<g class="fade" ${delay(d)}><text x="${x}" y="82" font-size="32" font-weight="700" fill="${color}">${s.len} ${unit(s.len)}</text>` +
+    `<text x="${x}" y="106" font-size="13" fill="${theme.sub}">${label}  ·  ${range(s)}</text></g>`;
+  const parts = [
+    block(32, current, theme.text, 'current streak', 0.3),
+    `<rect x="${FULL / 2 - 0.5}" y="58" width="1" height="54" fill="${theme.border}"/>`,
+    block(FULL / 2 + 32, longest, theme.accent, 'longest streak', 0.7),
+  ];
   return card({
-    w: FULL, h: 300, theme, T: 14, title: 'streak', command: 'git log --since="1 year ago"', body: parts.join('\n'),
+    w: FULL, h: 136, theme, T: 14, title: 'streak', command: 'git log --since="1 year ago"', body: parts.join('\n'),
     sample: data.sample,
-    label: `${data.calendar.total} contributions in the last year; current streak ${current.len} days; longest streak ${longest.len} days`,
+    label: `Current streak ${current.len} ${unit(current.len)}, ${range(current)}; longest streak ${longest.len} ${unit(longest.len)}, ${range(longest)}`,
   });
 }
 
