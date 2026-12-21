@@ -7,6 +7,7 @@ const LINE = {
   linkedin:
     '<rect x="2.5" y="2.5" width="19" height="19" rx="4"/><path d="M7.5 10.5v6M7.5 7.3v.2M11.5 16.5v-6M11.5 13.2c0-1.7 1.1-2.7 2.5-2.7s2.5 1 2.5 2.7v3.3"/>',
   mail: '<rect x="2.5" y="5" width="19" height="14" rx="2.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" stroke-linejoin="round"/>',
+  globe: '<circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c-3 3-4.5 6.2-4.5 9.5s1.5 6.5 4.5 9.5M12 2.5c3 3 4.5 6.2 4.5 9.5s-1.5 6.5-4.5 9.5"/>',
   box: '<rect x="4" y="4" width="16" height="16" rx="3"/>',
 };
 

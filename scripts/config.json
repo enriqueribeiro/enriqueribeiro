@@ -169,10 +169,15 @@
     },
     {
       "label": "E-mail",
-      "handle": "TBD",
-      "url": "",
-      "icon": "line:mail",
-      "placeholder": true
+      "handle": "contact@rrickr.com",
+      "url": "mailto:contact@rrickr.com",
+      "icon": "line:mail"
+    },
+    {
+      "label": "Website",
+      "handle": "rrickr.com",
+      "url": "https://rrickr.com",
+      "icon": "line:globe"
     }
   ],
   "focus": {
