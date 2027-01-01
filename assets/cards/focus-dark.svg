@@ -31,9 +31,10 @@ text{font-family:'JBM',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 <rect x="32" y="306" width="566" height="1" fill="#2A2B25"/>
 <rect class="pop" style="animation-delay:1.4s" x="32" y="324" width="22" height="22" rx="4" fill="#35421E"/>
 <rect class="pop" style="animation-delay:1.5s" x="59" y="324" width="22" height="22" rx="4" fill="#4B6022"/>
-<rect class="pop" style="animation-delay:1.6s" x="86" y="324" width="22" height="22" rx="4" fill="#648029"/>
+<rect class="pop" style="animation-delay:1.6s" x="86" y="324" width="22" height="22" rx="4" fill="#4B6022"/>
 <rect class="pop" style="animation-delay:1.7s" x="113" y="324" width="22" height="22" rx="4" fill="#648029"/>
 <rect class="pop" style="animation-delay:1.8s" x="140" y="324" width="22" height="22" rx="4" fill="#85A53A"/>
-<rect class="pop" style="animation-delay:1.9s" x="167" y="324" width="22" height="22" rx="4" fill="#B3CF62"/>
-<g class="fade" style="animation-delay:1.6s"><text x="206" y="335" font-size="15" font-weight="700" fill="#F1EFE6">since 2021</text><text x="206" y="354" font-size="13" fill="#A19E90">Support Screen (ZW) in production</text></g>
+<rect class="pop" style="animation-delay:1.9s" x="167" y="324" width="22" height="22" rx="4" fill="#85A53A"/>
+<rect class="pop" style="animation-delay:2s" x="194" y="324" width="22" height="22" rx="4" fill="#B3CF62"/>
+<g class="fade" style="animation-delay:1.6s"><text x="233" y="335" font-size="15" font-weight="700" fill="#F1EFE6">since 2021</text><text x="233" y="354" font-size="13" fill="#A19E90">Support Screen (ZW) in production</text></g>
 </svg>
